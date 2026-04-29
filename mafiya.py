@@ -47,8 +47,8 @@ API_TOKEN = API_PANELS[0]["token"]
 # ======================
 CHANNEL_1_URL = "https://t.me/mjnumberchannelofficial"
 CHANNEL_2_URL = "https://t.me/mjotpgroup"
-OWNER_1_LINK = "https:/X_4"
-OWNER_2_LINK = "https:/4"
+OWNER_1_LINK = "t.me/Beginner_jack"
+OWNER_2_LINK = "t.me/Beginner_jack"
 
 # ======================
 # 🤖 إعدادات البوت
@@ -293,16 +293,16 @@ class CRAPI:
                             all_messages.extend(data.get('data', []))
 
                 except Exception as e:
-                    print(f"[API] خطأ في لوحة: {panel['url']} | {e}")
+                    print(f"[API] ❌ Error in panel: {panel['url']} | {e} ⚠️")
 
             return all_messages
 
         except Exception as e:
-            print(f"[API] ❌ خطأ عام في جلب البيانات: {e}")
+            print(f"[API] ❌ 𝙂𝙀𝙉𝙀𝙍𝘼𝙇 𝙁𝙀𝙏𝘾𝙃 𝙀𝙍𝙍𝙊𝙍 → {e}")
             return []
             
         except Exception as e:
-            print(f"[API] ❌ خطأ في جلب البيانات: {e}")
+            print(f"[API] ❌ 𝙁𝙀𝙏𝘾𝙃 𝙀𝙍𝙍𝙊𝙍 → {e}")
             return []
     
     def check_token_valid(self):
@@ -599,7 +599,7 @@ FORCE_SUB_CHANNELS = [
     CHANNEL_2_URL
 ]
 
-OTP_GROUP_LINK = "https://t.me/MAFYA_Numbers"
+OTP_GROUP_LINK = "https://t.me/mjotpgroup"
 
 def is_force_sub_enabled():
     val = get_setting("force_sub")
@@ -624,7 +624,7 @@ def send_force_sub(message):
     
     bot.send_message(
         message.chat.id,
-        "🔒 يجب الاشتراك في القنوات أولاً ثم اضغط تأكيد",
+        "🔒 𝙎𝙐𝘽𝙎𝘾𝙍𝙄𝘽𝙀 𝙁𝙄𝙍𝙎𝙏 → 𝙏𝙃𝙀𝙉 𝘾𝙊𝙉𝙁𝙄𝙍𝙈",
         reply_markup=markup
     )
 
